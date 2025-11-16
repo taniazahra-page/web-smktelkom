@@ -1,0 +1,348 @@
+/* ==========================================
+   ACCESSIBILITY MENU STYLES - FINAL FIXED VERSION
+   ========================================== */
+
+/* ===============================
+   🌑 DARK MODE - MODERN & STABIL
+=============================== */
+.highContrast {
+  background: #0d0e10 !important;
+  color: #f5f5f7 !important;
+  filter: none !important;
+}
+
+/* Semua elemen umum */
+.highContrast * {
+  color: #f5f5f7 !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  background: #1a1a1a !important; /* solid untuk dark mode */
+}
+
+/* ===================================
+   🎨 HERO SECTION - TETAP TERLIHAT
+=================================== */
+.highContrast .hero,
+.highContrast [class*="hero"],
+.highContrast .banner,
+.highContrast .image-container {
+  background: rgba(30, 32, 36, 0.95) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+/* Hero images tetap terlihat */
+.highContrast .hero img,
+.highContrast .hero video,
+.highContrast .image-container img,
+.highContrast img[alt*="hero"],
+.highContrast img[class*="hero"] {
+  opacity: 1 !important;
+  filter: brightness(0.9) contrast(1.05) !important;
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* ===================================
+   📦 KONTAINER & CARD
+=================================== */
+.highContrast section,
+.highContrast .container,
+.highContrast .content,
+.highContrast .card,
+.highContrast .box,
+.highContrast .wrapper {
+  background: rgba(30, 32, 36, 0.9) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 12px !important;
+  backdrop-filter: blur(10px) saturate(140%) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(140%) !important;
+}
+
+/* ===================================
+   🔘 TOMBOL
+=================================== */
+.highContrast button {
+  background: linear-gradient(135deg, #2b2c30, #1b1c1f) !important;
+  color: #fefefe !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease-in-out;
+}
+
+.highContrast button:hover {
+  background: linear-gradient(135deg, #3b3c42, #232427) !important;
+  color: #ffeb99 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.2);
+}
+
+/* ===================================
+   🔗 LINK
+=================================== */
+.highContrast a {
+  color: #facc15 !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+.highContrast a:hover {
+  color: #fde68a !important;
+  text-shadow: 0 0 6px rgba(255, 215, 0, 0.3);
+}
+
+/* ===================================
+   💡 TEKS KONTRAS
+=================================== */
+.highContrast h1,
+.highContrast h2,
+.highContrast h3,
+.highContrast h4,
+.highContrast h5,
+.highContrast h6 {
+  color: #ffffff !important;
+}
+
+.highContrast p,
+.highContrast span,
+.highContrast li {
+  color: #e0e0e5 !important;
+}
+
+/* ===================================
+   🧭 HEADER & FOOTER
+=================================== */
+.highContrast header,
+.highContrast .navbar,
+.highContrast nav,
+.highContrast footer {
+  background: rgba(13, 14, 16, 0.98) !important;
+  backdrop-filter: blur(12px) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(160%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6) !important;
+  position: fixed;
+  z-index: 9999;
+}
+
+.highContrast header a,
+.highContrast .navbar a {
+  color: #f5f5f7 !important;
+}
+
+.highContrast header a:hover,
+.highContrast .navbar a:hover {
+  color: #facc15 !important;
+  text-shadow: 0 0 6px rgba(250, 204, 21, 0.4);
+}
+
+/* ===================================
+   🪩 ICONS & IMAGES
+=================================== */
+.highContrast img,
+.highContrast svg {
+  filter: brightness(0.9) contrast(1.1) !important;
+}
+
+.highContrast .icon {
+  color: #facc15 !important;
+}
+
+/* ===================================
+   🔲 FOCUS & INTERACTIVE
+=================================== */
+.highContrast *:focus {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 4px !important;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(250, 204, 21, 0.3);
+  transition: outline 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ===================================
+   ✍️ TEXT SPACING
+=================================== */
+.textSpacing * {
+  line-height: 1.8 !important;
+  letter-spacing: 0.08em !important;
+  word-spacing: 0.12em !important;
+}
+
+/* ===================================
+   ⚡ HIGHLIGHT LINKS
+=================================== */
+.highlightLinks a {
+  background-color: rgba(250, 204, 21, 0.25) !important;
+  padding: 3px 6px !important;
+  border-radius: 6px !important;
+  text-decoration: underline !important;
+  font-weight: 600 !important;
+  box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.3) !important;
+}
+
+.highlightLinks a:hover {
+  background-color: rgba(250, 204, 21, 0.5) !important;
+  color: #111 !important;
+}
+
+/* ===================================
+   🧭 ACCESSIBILITY MENU - FINAL FIX
+=================================== */
+.accessibility-menu {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 320px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background-color: #0d0e10 !important; /* solid, tidak transparan */
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  padding: 1rem;
+  z-index: 99999;
+  transition: all 0.4s ease;
+  color: #f5f5f5;
+}
+
+/* Saat High Contrast aktif - background solid tanpa transparansi */
+.highContrast .accessibility-menu {
+  background-color: #000000 !important; /* solid hitam, tidak transparan */
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1) !important;
+  color: #ffffff !important;
+  /* Pastikan tidak memengaruhi elemen lain di halaman */
+  position: fixed !important;
+  z-index: 99999 !important;
+}
+
+/* Saat Focus Glow aktif - background solid tanpa transparansi */
+.focusGlow .accessibility-menu {
+  background-color: #777e97 !important; /* solid abu-abu, tidak transparan */
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  box-shadow: 0 0 25px rgba(79, 172, 254, 0.25) !important;
+  color: #f5f5f5 !important;
+  /* Pastikan tidak memengaruhi elemen lain di halaman */
+  position: fixed !important;
+  z-index: 99999 !important;
+}
+
+/* Tombol-tombol di dalam menu */
+.accessibility-menu button,
+.accessibility-menu select,
+.accessibility-menu a {
+  position: relative;
+  z-index: 1;
+  background-color: #1b1c20;
+  color: #f5f5f5;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  width: 100%;
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover dan fokus tombol */
+.accessibility-menu button:hover,
+.accessibility-menu select:hover,
+.accessibility-menu a:hover {
+  background-color: #2a2b31;
+}
+
+.accessibility-menu button:focus,
+.accessibility-menu select:focus,
+.accessibility-menu a:focus {
+  outline: 2px solid #ffd43b;
+  background-color: #2e3036;
+}
+
+/* Responsif mobile */
+@media (max-width: 640px) {
+  .accessibility-menu {
+    width: calc(100vw - 2rem);
+    right: 1rem;
+    top: 70px;
+    border-radius: 12px;
+    max-height: 75vh;
+  }
+}
+
+
+/* ===================================
+   🪄 TRANSISI LEMBUT
+=================================== */
+.accessibility-menu,
+.highContrast,
+.textSpacing,
+.highlightLinks {
+  transition: all 0.4s ease-in-out !important;
+}
+
+/* ===================================
+   🌌 FOCUS GLOW MODE
+=================================== */
+.focusGlow {
+  background-color: #0d0d0d !important;
+  color: #e0e0e0 !important;
+  transition: all 0.4s ease;
+}
+.focusGlow * {
+  background: #0d0d0d;
+  color: inherit !important;
+  border-color: rgba(255, 255, 255, 0.15) !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+.focusGlow .hero,
+.focusGlow [class*="hero"],
+.focusGlow .banner,
+.focusGlow .image-container {
+  background: rgba(20, 22, 28, 0.95) !important;
+  border: 1px solid rgba(79, 172, 254, 0.3) !important;
+  backdrop-filter: blur(10px) !important;
+  box-shadow: 0 0 20px rgba(79, 172, 254, 0.2) !important;
+}
+.focusGlow h1,
+.focusGlow h2,
+.focusGlow h3,
+.focusGlow h4,
+.focusGlow h5,
+.focusGlow h6 {
+  color: #a0c4ff !important;
+  text-shadow: 0 0 10px #4facfe, 0 0 20px #00f2fe !important; /* efek glow pada heading */
+}
+.focusGlow a,
+.focusGlow button {
+  color: #a0c4ff !important;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 0;
+}
+.focusGlow a:hover,
+.focusGlow button:hover {
+  color: #fff !important;
+  text-shadow: 0 0 8px #4facfe, 0 0 15px #00f2fe;
+}
+.focusGlow *:focus {
+  outline: none !important;
+  box-shadow: 0 0 10px #4facfe, 0 0 20px #00f2fe, 0 0 30px #4facfe !important; /* efek glow lebih kuat */
+  border-color: #00f2fe !important;
+  transition: box-shadow 0.2s ease-in-out;
+}
+.focusGlow header,
+.focusGlow nav,
+.focusGlow footer {
+  background: rgba(15, 17, 22, 0.95) !important;
+  backdrop-filter: blur(14px) saturate(180%) !important;
+  border-bottom: 1px solid rgba(79, 172, 254, 0.35) !important;
+  box-shadow: 0 0 25px rgba(79, 172, 254, 0.25) !important;
+  position: fixed;
+  z-index: 9999;
+}
